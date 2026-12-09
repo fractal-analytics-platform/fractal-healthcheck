@@ -1,3 +1,7 @@
+# Unreleased
+
+* Deprecate Python 3.11
+
 # 0.1.29
 
 * Deprecate Python 3.10.
